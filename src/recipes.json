@@ -9,6 +9,81 @@
  },
  "recipes": [
   {
+   "slug": "chocolate-hazelnut-banana-roll",
+   "title": "Chocolate Hazelnut Banana Roll",
+   "seoTitle": "Rice Paper Banana Roll with Chocolate Hazelnut (Air Fryer)",
+   "description": "A crispy air fryer rice paper roll with banana, whole hazelnuts and warm chocolate hazelnut spread. Tastes like a Nutella crêpe, about 320 kcal.",
+   "series": "Rice Paper Series",
+   "seriesOrder": 1,
+   "tile": "tan",
+   "tag": "Air fryer",
+   "cats": [
+    "desserts",
+    "snacks"
+   ],
+   "protein": null,
+   "kcal": 320,
+   "per": "roll",
+   "time": "Air fry 12 min at 200°C",
+   "timeShort": "Air fryer",
+   "prepMinutes": 8,
+   "cookMinutes": 12,
+   "makes": "Makes 1",
+   "category": "Dessert",
+   "keywords": [
+    "rice paper banana roll",
+    "rice paper dessert",
+    "air fryer dessert",
+    "nutella crepe rice paper",
+    "rice paper recipes"
+   ],
+   "intro": "Like a Nutella crêpe, but light and crispy. Banana and whole hazelnuts wrapped in egg-dipped rice paper, air fried until golden, then finished with warm chocolate hazelnut spread.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "1 egg",
+      "1 tbsp egg white",
+      "1 tbsp almond milk",
+      "2 rice paper sheets",
+      "½ banana, halved lengthways",
+      "A few whole hazelnuts",
+      "30g chocolate hazelnut spread"
+     ]
+    }
+   ],
+   "method": [
+    "Whisk the egg, egg white and almond milk in a wide pan.",
+    "Soak both rice paper sheets in the egg mix until soft, then lay them flat on top of each other.",
+    "Lay one banana half on the rice paper and press a few whole hazelnuts into it.",
+    "Top with the other banana half and roll it up tightly.",
+    "Air fry for 12 minutes at 200°C, until golden and crispy.",
+    "Cut it open and spread the chocolate hazelnut spread over the warm banana."
+   ],
+   "tip": "I tried 2 versions: you can spread the hazelnut spread inside before air frying, but adding it after works best. It stays warm and gooey and doesn't go watery.",
+   "noteExtra": "Most of the egg mix stays in the pan, so it isn't all counted.",
+   "photos": [
+    {
+     "src": "photos/bananaroll-1.jpg",
+     "alt": "A crispy rice paper banana roll topped with chocolate hazelnut spread, with a jar of spread behind"
+    },
+    {
+     "src": "photos/bananaroll-2.jpg",
+     "alt": "A golden rice paper banana roll on a plate with chocolate hazelnut spread oozing out"
+    },
+    {
+     "src": "photos/bananaroll-3.jpg",
+     "alt": "The gooey chocolate hazelnut and banana centre of the roll, held up close"
+    },
+    {
+     "src": "photos/bananaroll-4.jpg",
+     "alt": "Holding the banana roll in front of a jar of chocolate hazelnut spread"
+    }
+   ],
+   "datePublished": "2026-11-30",
+   "draft": false
+  },
+  {
    "slug": "ferrero-rocher-pie",
    "title": "Healthyish Ferrero Rocher Pie",
    "doodle": "pie",
@@ -1405,6 +1480,10 @@
   "apple-a-day": {
    "name": "Apple a Day",
    "intro": "My Apple a Day series for apple season: five apple recipes, from chocolate apple cups to apple crumble for breakfast."
+  },
+  "rice-paper-series": {
+   "name": "Rice Paper Series",
+   "intro": "After my rice paper apple pie, I had to see what else rice paper could do. I tested 4 rice paper recipes: these are the ones that worked."
   }
  }
 }
