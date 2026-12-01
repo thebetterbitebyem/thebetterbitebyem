@@ -9,6 +9,94 @@
  },
  "recipes": [
   {
+   "slug": "rice-paper-almond-croissant",
+   "title": "Rice Paper Almond Croissant",
+   "seoTitle": "High Protein Rice Paper Almond Croissant (Air Fryer)",
+   "description": "A crispy air fryer almond croissant made with rice paper and a sweet almond and vanilla protein filling. 14g protein and about 310 kcal each.",
+   "series": "Rice Paper Series",
+   "seriesOrder": 2,
+   "tile": "tan",
+   "tag": "Air fryer",
+   "cats": [
+    "breakfast",
+    "snacks"
+   ],
+   "protein": 14,
+   "kcal": 310,
+   "per": "croissant",
+   "time": "Air fry 10 min at 200°C",
+   "timeShort": "Air fryer",
+   "prepMinutes": 10,
+   "cookMinutes": 10,
+   "makes": "Makes 2",
+   "category": "Snack",
+   "keywords": [
+    "rice paper almond croissant",
+    "high protein almond croissant",
+    "rice paper croissant",
+    "protein croissant",
+    "air fryer rice paper",
+    "rice paper recipes"
+   ],
+   "intro": "Almond croissant, but make it fit my macros. A sweet almond and vanilla protein filling rolled up in egg-dipped rice paper, topped with flaked almonds and air fried until crispy outside and soft inside.",
+   "groups": [
+    {
+     "name": "Filling",
+     "items": [
+      "3 tbsp almond flour",
+      "2 tbsp vanilla protein powder",
+      "1 heaped tbsp almond butter",
+      "1 tbsp egg white",
+      "½ tbsp maple syrup",
+      "¼ tsp almond extract",
+      "2.5 tbsp almond milk, added slowly"
+     ]
+    },
+    {
+     "name": "Dip and topping",
+     "items": [
+      "½ cup egg white",
+      "¼ cup almond milk",
+      "A splash of maple syrup",
+      "4 rice paper sheets",
+      "Flaked almonds",
+      "Icing sugar, to dust (optional)"
+     ]
+    }
+   ],
+   "method": [
+    "Mix the almond flour and vanilla protein powder, then add the almond butter.",
+    "Add the egg white, maple syrup, almond extract and 1 tbsp of the almond milk. Stir, adding the rest of the milk a little at a time until it's a thick paste.",
+    "Mix the egg white, almond milk and maple syrup for the dip in a wide pan. Soak 2 rice paper sheets until soft, then lay them flat on top of each other.",
+    "Add half the filling and roll it up. Repeat with the other 2 sheets to make 2.",
+    "Top with flaked almonds.",
+    "Air fry for 10 minutes at 200°C, until golden and crispy.",
+    "Dust with icing sugar if you like."
+   ],
+   "tip": "Use 2 rice paper sheets for each croissant for extra crispiness.",
+   "noteExtra": "Most of the egg white dip stays in the pan, so it isn't all counted.",
+   "photos": [
+    {
+     "src": "photos/almondcroissant-1.jpg",
+     "alt": "A rice paper almond croissant cut open to show the almond filling, topped with toasted flaked almonds and icing sugar"
+    },
+    {
+     "src": "photos/almondcroissant-2.jpg",
+     "alt": "Holding a whole crispy rice paper almond croissant dusted with icing sugar"
+    },
+    {
+     "src": "photos/almondcroissant-3.jpg",
+     "alt": "The soft almond filling inside a golden rice paper croissant on a plate"
+    },
+    {
+     "src": "photos/almondcroissant-4.jpg",
+     "alt": "Two rice paper almond croissants on a plate dusted with icing sugar"
+    }
+   ],
+   "datePublished": "2026-12-01",
+   "draft": false
+  },
+  {
    "slug": "chocolate-hazelnut-banana-roll",
    "title": "Chocolate Hazelnut Banana Roll",
    "seoTitle": "Rice Paper Banana Roll with Chocolate Hazelnut (Air Fryer)",
