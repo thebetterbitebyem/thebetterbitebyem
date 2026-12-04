@@ -99,7 +99,9 @@
     }
    ],
    "datePublished": "2026-12-04",
-   "draft": false
+   "draft": false,
+   "reel": "https://www.instagram.com/p/DgdKnnSth28/",
+   "igOrder": 0
   },
   {
    "slug": "rice-paper-almond-croissant",
@@ -187,7 +189,9 @@
     }
    ],
    "datePublished": "2026-12-01",
-   "draft": false
+   "draft": false,
+   "reel": "https://www.instagram.com/p/Dgagm1rtQip/",
+   "igOrder": 1
   },
   {
    "slug": "chocolate-hazelnut-banana-roll",
@@ -262,7 +266,9 @@
     }
    ],
    "datePublished": "2026-11-30",
-   "draft": false
+   "draft": false,
+   "reel": "https://www.instagram.com/p/DgYDYkKNE0b/",
+   "igOrder": 2
   },
   {
    "slug": "ferrero-rocher-pie",
@@ -354,7 +360,7 @@
    "shareFrom": "ferrero-2",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgAbOh4Nmim/",
-   "igOrder": 0
+   "igOrder": 3
   },
   {
    "kind": "post",
@@ -520,7 +526,7 @@
    ],
    "datePublished": "2026-11-22",
    "draft": false,
-   "igOrder": 9,
+   "igOrder": 12,
    "reels": [
     {
      "label": "Round 1: cottage cheese",
@@ -611,7 +617,7 @@
    "draft": false,
    "seriesOrder": 4,
    "reel": "https://www.instagram.com/p/Df5EZctNULE/",
-   "igOrder": 1,
+   "igOrder": 4,
    "carbs": 72,
    "fat": 18,
    "fibre": 4,
@@ -692,7 +698,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfSpDQBtFEp/",
-   "igOrder": 7,
+   "igOrder": 10,
    "prepMinutes": 10
   },
   {
@@ -844,7 +850,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfKljStNQ5x/",
-   "igOrder": 8,
+   "igOrder": 11,
    "prepMinutes": 30
   },
   {
@@ -971,7 +977,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/De14jdUNN3R/",
-   "igOrder": 11,
+   "igOrder": 14,
    "prepMinutes": 5
   },
   {
@@ -1028,7 +1034,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DeZdffmNx6r/",
-   "igOrder": 15,
+   "igOrder": 18,
    "prepMinutes": 10
   },
   {
@@ -1090,7 +1096,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dew8IJ3NnDQ/",
-   "igOrder": 12,
+   "igOrder": 15,
    "prepMinutes": 10
   },
   {
@@ -1160,7 +1166,7 @@
    "draft": false,
    "seriesOrder": 3.5,
    "reel": "https://www.instagram.com/p/De7NCGLtWd8/",
-   "igOrder": 10,
+   "igOrder": 13,
    "prepMinutes": 5
   },
   {
@@ -1222,7 +1228,7 @@
    "draft": false,
    "seriesOrder": 1,
    "reel": "https://www.instagram.com/p/DelxrvzN-Rm/",
-   "igOrder": 14
+   "igOrder": 17
   },
   {
    "slug": "pre-run-protein-toast",
@@ -1284,7 +1290,7 @@
    "draft": false,
    "seriesOrder": 2,
    "reel": "https://www.instagram.com/p/DerxHshtgRG/",
-   "igOrder": 13
+   "igOrder": 16
   },
   {
    "slug": "chocolate-apple-cups",
@@ -1350,7 +1356,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DffcmyctWRt/",
-   "igOrder": 6,
+   "igOrder": 9,
    "prepMinutes": 15
   },
   {
@@ -1424,7 +1430,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfh918pNc0T/",
-   "igOrder": 5,
+   "igOrder": 8,
    "prepMinutes": 5
   },
   {
@@ -1495,7 +1501,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfkdqpnt0gh/",
-   "igOrder": 4,
+   "igOrder": 7,
    "prepMinutes": 5
   },
   {
@@ -1574,7 +1580,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfnCxfHtmWs/",
-   "igOrder": 3,
+   "igOrder": 6,
    "prepMinutes": 10,
    "proteinNote": "from the yogurt",
    "pill": "11g protein with yogurt"
@@ -1648,7 +1654,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfpo0tatHTt/",
-   "igOrder": 2,
+   "igOrder": 5,
    "prepMinutes": 5,
    "cookMinutes": 15
   }
