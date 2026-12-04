@@ -9,6 +9,99 @@
  },
  "recipes": [
   {
+   "slug": "rice-paper-cinnamon-roll",
+   "title": "Rice Paper Cinnamon Roll",
+   "seoTitle": "Rice Paper Cinnamon Roll (Air Fryer, No Dough)",
+   "description": "A crispy air fryer cinnamon roll made with rice paper, cinnamon sugar and a Greek yogurt cream cheese frosting. No dough, about 320 kcal.",
+   "series": "Rice Paper Series",
+   "seriesOrder": 3,
+   "tile": "tan",
+   "tag": "Air fryer",
+   "cats": [
+    "desserts",
+    "snacks"
+   ],
+   "protein": null,
+   "kcal": 320,
+   "per": "roll",
+   "time": "Air fry ~12 min at 200°C",
+   "timeShort": "Air fryer",
+   "prepMinutes": 10,
+   "cookMinutes": 12,
+   "makes": "Makes 1",
+   "category": "Dessert",
+   "keywords": [
+    "rice paper cinnamon roll",
+    "air fryer cinnamon roll",
+    "healthy cinnamon roll",
+    "cinnamon roll without dough",
+    "rice paper dessert",
+    "rice paper recipes"
+   ],
+   "intro": "Cinnamon roll, but make it with rice paper. Four egg-dipped sheets sprinkled with cinnamon sugar, rolled up, coiled into a swirl and air fried until crispy, then topped with a quick Greek yogurt cream cheese frosting.",
+   "groups": [
+    {
+     "name": "Dip",
+     "items": [
+      "Egg white, enough to cover the base of the pan",
+      "¼ cup almond milk",
+      "1 heaped tsp cinnamon",
+      "1 tsp maple syrup"
+     ]
+    },
+    {
+     "name": "Filling",
+     "items": [
+      "4 rice paper sheets",
+      "2 tbsp coconut sugar",
+      "2 tsp cinnamon"
+     ]
+    },
+    {
+     "name": "Frosting",
+     "items": [
+      "1 tbsp 0% Greek yogurt",
+      "1 tbsp cream cheese",
+      "1 tsp maple syrup"
+     ]
+    }
+   ],
+   "method": [
+    "Whisk the egg white, almond milk, cinnamon and maple syrup in a wide pan.",
+    "Soak the 4 rice paper sheets in the dip until soft, then overlap them into a square (the last photo shows how I laid them out).",
+    "Mix the coconut sugar and cinnamon, then sprinkle it all over the rice paper.",
+    "Roll it up tightly, then coil it into a swirl.",
+    "Air fry for about 12 minutes at 200°C, until crispy.",
+    "Mix the Greek yogurt, cream cheese and maple syrup, spread it over the roll and finish with a dusting of cinnamon."
+   ],
+   "tip": "Mix the coconut sugar and cinnamon first, then sprinkle. The last photo shows how I overlapped the 4 sheets.",
+   "noteExtra": "Most of the dip stays in the pan, so it isn't all counted.",
+   "photos": [
+    {
+     "src": "photos/cinnamonroll-1.jpg",
+     "alt": "A crispy rice paper cinnamon roll topped with Greek yogurt cream cheese frosting and a dusting of cinnamon"
+    },
+    {
+     "src": "photos/cinnamonroll-2.jpg",
+     "alt": "Holding half of the cinnamon roll to show the gooey cinnamon sugar layers inside"
+    },
+    {
+     "src": "photos/cinnamonroll-3.jpg",
+     "alt": "The rice paper cinnamon roll cut in half on a speckled plate, showing the cinnamon swirl"
+    },
+    {
+     "src": "photos/cinnamonroll-4.jpg",
+     "alt": "Two halves of the frosted cinnamon roll on a plate"
+    },
+    {
+     "src": "photos/cinnamonroll-5.jpg",
+     "alt": "Sketch of 4 rice paper sheets overlapped in a 2 by 2 square, numbered 1 to 4"
+    }
+   ],
+   "datePublished": "2026-12-04",
+   "draft": false
+  },
+  {
    "slug": "rice-paper-almond-croissant",
    "title": "Rice Paper Almond Croissant",
    "seoTitle": "High Protein Rice Paper Almond Croissant (Air Fryer)",
