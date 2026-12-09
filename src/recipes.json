@@ -9,6 +9,87 @@
  },
  "recipes": [
   {
+   "slug": "christmas-tree-date-bark",
+   "title": "Christmas Tree Date Bark",
+   "seoTitle": "Christmas Tree Date Bark (No Bake)",
+   "description": "Easy no-bake Christmas tree date bark: dates and almond butter covered in dark chocolate, decorated with pistachios, cranberries and hazelnuts.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 2,
+   "tile": "tan",
+   "tag": "No bake",
+   "pill": "Made with dates",
+   "cats": [
+    "desserts",
+    "snacks",
+    "festive"
+   ],
+   "protein": null,
+   "kcal": null,
+   "per": "tree",
+   "time": "20 min + chilling",
+   "timeShort": "20 min + chill",
+   "prepMinutes": 20,
+   "makes": "Makes 1 tree",
+   "category": "Dessert",
+   "keywords": [
+    "christmas tree date bark",
+    "date bark",
+    "no bake christmas dessert",
+    "christmas tree chocolate bark",
+    "healthy christmas treats",
+    "date bark recipe"
+   ],
+   "intro": "My kind of Christmas tree decorating. Squashed dates and almond butter, covered in dark chocolate and decorated in stripes of pistachios, cranberries and hazelnuts, with a chocolate star on top. No bake, and you can decorate it your way.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "About 10 dates, pitted",
+      "2 tbsp almond butter",
+      "About 80g dark chocolate, melted",
+      "Half a caramelised biscuit (for the trunk)"
+     ]
+    },
+    {
+     "name": "To decorate",
+     "items": [
+      "Hazelnuts",
+      "Pistachios, crushed",
+      "Dried cranberries",
+      "Coconut",
+      "A chocolate star"
+     ]
+    }
+   ],
+   "method": [
+    "Pack the dates into a piping bag and roll them flat.",
+    "Add the almond butter and press it flat on top.",
+    "Chill until firm, then peel off the bag and trim into a tree shape.",
+    "Add the biscuit trunk and cover everything with the melted chocolate.",
+    "Decorate in stripes, then chill to set."
+   ],
+   "tip": "Decorate it your way. I went with stripes of hazelnuts, crushed pistachios and cranberries, a sprinkle of coconut and a chocolate star on top.",
+   "photos": [
+    {
+     "src": "photos/datebark-1.jpg",
+     "alt": "Christmas tree date bark decorated with stripes of pistachios, cranberries and hazelnuts and a chocolate star, on a festive village plate",
+     "pos": "50% 8%"
+    },
+    {
+     "src": "photos/datebark-2.jpg",
+     "alt": "Holding up a piece of date bark to show the layers of dates, almond butter and dark chocolate"
+    },
+    {
+     "src": "photos/datebark-3.jpg",
+     "alt": "Christmas tree date bark on baking paper, seen from above",
+     "pos": "50% 15%"
+    }
+   ],
+   "datePublished": "2026-12-09",
+   "draft": false,
+   "igOrder": 0
+  },
+  {
    "slug": "gingerbread-cheesecake-bites",
    "title": "Gingerbread Cheesecake Bites",
    "seoTitle": "Gingerbread Cheesecake Bites (No Bake, 3 Ingredients)",
@@ -81,7 +162,7 @@
    "datePublished": "2026-12-07",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgqAeMZNWzy/",
-   "igOrder": 0
+   "igOrder": 1
   },
   {
    "slug": "rice-paper-cinnamon-roll",
@@ -176,7 +257,7 @@
    "datePublished": "2026-12-04",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgdKnnSth28/",
-   "igOrder": 1
+   "igOrder": 2
   },
   {
    "slug": "rice-paper-almond-croissant",
@@ -266,7 +347,7 @@
    "datePublished": "2026-12-01",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dgagm1rtQip/",
-   "igOrder": 2
+   "igOrder": 3
   },
   {
    "slug": "chocolate-hazelnut-banana-roll",
@@ -343,7 +424,7 @@
    "datePublished": "2026-11-30",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgYDYkKNE0b/",
-   "igOrder": 3
+   "igOrder": 4
   },
   {
    "slug": "ferrero-rocher-pie",
@@ -435,7 +516,7 @@
    "shareFrom": "ferrero-2",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgAbOh4Nmim/",
-   "igOrder": 4
+   "igOrder": 5
   },
   {
    "kind": "post",
@@ -601,7 +682,7 @@
    ],
    "datePublished": "2026-11-22",
    "draft": false,
-   "igOrder": 13,
+   "igOrder": 14,
    "reels": [
     {
      "label": "Round 1: cottage cheese",
@@ -692,7 +773,7 @@
    "draft": false,
    "seriesOrder": 4,
    "reel": "https://www.instagram.com/p/Df5EZctNULE/",
-   "igOrder": 5,
+   "igOrder": 6,
    "carbs": 72,
    "fat": 18,
    "fibre": 4,
@@ -773,7 +854,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfSpDQBtFEp/",
-   "igOrder": 11,
+   "igOrder": 12,
    "prepMinutes": 10
   },
   {
@@ -925,7 +1006,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfKljStNQ5x/",
-   "igOrder": 12,
+   "igOrder": 13,
    "prepMinutes": 30
   },
   {
@@ -1052,7 +1133,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/De14jdUNN3R/",
-   "igOrder": 15,
+   "igOrder": 16,
    "prepMinutes": 5
   },
   {
@@ -1109,7 +1190,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DeZdffmNx6r/",
-   "igOrder": 19,
+   "igOrder": 20,
    "prepMinutes": 10
   },
   {
@@ -1171,7 +1252,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dew8IJ3NnDQ/",
-   "igOrder": 16,
+   "igOrder": 17,
    "prepMinutes": 10
   },
   {
@@ -1241,7 +1322,7 @@
    "draft": false,
    "seriesOrder": 3.5,
    "reel": "https://www.instagram.com/p/De7NCGLtWd8/",
-   "igOrder": 14,
+   "igOrder": 15,
    "prepMinutes": 5
   },
   {
@@ -1303,7 +1384,7 @@
    "draft": false,
    "seriesOrder": 1,
    "reel": "https://www.instagram.com/p/DelxrvzN-Rm/",
-   "igOrder": 18
+   "igOrder": 19
   },
   {
    "slug": "pre-run-protein-toast",
@@ -1365,7 +1446,7 @@
    "draft": false,
    "seriesOrder": 2,
    "reel": "https://www.instagram.com/p/DerxHshtgRG/",
-   "igOrder": 17
+   "igOrder": 18
   },
   {
    "slug": "chocolate-apple-cups",
@@ -1431,7 +1512,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DffcmyctWRt/",
-   "igOrder": 10,
+   "igOrder": 11,
    "prepMinutes": 15
   },
   {
@@ -1505,7 +1586,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfh918pNc0T/",
-   "igOrder": 9,
+   "igOrder": 10,
    "prepMinutes": 5
   },
   {
@@ -1576,7 +1657,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfkdqpnt0gh/",
-   "igOrder": 8,
+   "igOrder": 9,
    "prepMinutes": 5
   },
   {
@@ -1655,7 +1736,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfnCxfHtmWs/",
-   "igOrder": 7,
+   "igOrder": 8,
    "prepMinutes": 10,
    "proteinNote": "from the yogurt",
    "pill": "11g protein with yogurt"
@@ -1729,7 +1810,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfpo0tatHTt/",
-   "igOrder": 6,
+   "igOrder": 7,
    "prepMinutes": 5,
    "cookMinutes": 15
   }

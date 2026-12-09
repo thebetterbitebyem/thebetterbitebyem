@@ -133,7 +133,9 @@ def pill_text(r):
         return r["pill"]
     if r.get("protein"):
         return f"{r['protein']}g protein"
-    return f"~{r['kcal']} kcal"
+    if r.get("kcal"):
+        return f"~{r['kcal']} kcal"
+    return r.get("tag", "")
 
 
 def search_text(r):
@@ -380,6 +382,8 @@ def nutrition_figures(r):
             figs.append(f"{r[key]}g {label}")
     if r.get("kcal"):
         figs.append(f"about {r['kcal']} kcal")
+    if not figs:
+        return ""
     return figs[0] if len(figs) == 1 else ", ".join(figs[:-1]) + " and " + figs[-1]
 
 
@@ -411,7 +415,7 @@ def recipe_ld(r):
         "recipeCuisine": r.get("cuisine", SITE.get("cuisine", "British")),
         "recipeYield": portions(r),
         "keywords": ", ".join(r.get("keywords", [])),
-        "nutrition": nutrition,
+        **({"nutrition": nutrition} if len(nutrition) > 2 else {}),
         "recipeIngredient": [i for g in r["groups"] for i in g["items"]],
         "recipeInstructions": [
             {"@type": "HowToStep", "position": n + 1, "name": step_name(s), "text": s, "url": f"{page_url(r)}#step-{n + 1}"}
@@ -467,8 +471,8 @@ def build_recipe(r):
     stats.append(f'<div><dt>{icon("clock")}Time</dt><dd>{esc(r["time"])}</dd></div>')
     stats.append(f'<div><dt>{icon("cutlery")}Makes</dt><dd>{esc(portions(r))}</dd></div>')
     stat_class = {2: " two", 3: " three", 4: ""}[len(stats)]
-    note = f"Per {esc(r['per'])}: {nutrition_figures(r)}. " + (esc(r["noteExtra"]) + " " if r.get("noteExtra") else "") + \
-           "These are estimates and vary with the brands you use."
+    note = (f"Per {esc(r['per'])}: {nutrition_figures(r)}. " + (esc(r["noteExtra"]) + " " if r.get("noteExtra") else "") +
+            "These are estimates and vary with the brands you use.") if nutrition_figures(r) else ""
 
     images = share_images(r)
     title = f"{r.get('seoTitle', r['title'])} | The Better Bite"
@@ -495,7 +499,7 @@ def build_recipe(r):
           <dl class="stats{stat_class}">
             {''.join(stats)}
           </dl>
-          <p class="note">{note}</p>
+          {f'<p class="note">{note}</p>' if note else ''}
         </div>
       </div>
       <div class="recipe-body">
