@@ -76,12 +76,16 @@
      "pos": "50% 8%"
     },
     {
-     "src": "photos/datebark-4.jpg",
-     "alt": "Close-up of the Christmas tree date bark from above, with stripes of pistachios, cranberries and hazelnuts"
+     "src": "photos/datebark-7.jpg",
+     "alt": "A piece of date bark from the side, showing the date base, the almond butter layer and the chocolate on top"
     },
     {
      "src": "photos/datebark-2.jpg",
      "alt": "Holding up a piece of date bark to show the layers of dates, almond butter and dark chocolate"
+    },
+    {
+     "src": "photos/datebark-8.jpg",
+     "alt": "A piece broken off the date bark tree to show the layers inside"
     },
     {
      "src": "photos/datebark-5.jpg",
@@ -91,10 +95,6 @@
      "src": "photos/datebark-3.jpg",
      "alt": "Christmas tree date bark on baking paper, seen from above",
      "pos": "50% 15%"
-    },
-    {
-     "src": "photos/datebark-6.jpg",
-     "alt": "The whole Christmas tree date bark on a festive village plate"
     }
    ],
    "datePublished": "2026-12-09",
