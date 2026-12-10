@@ -215,8 +215,8 @@ footer .brand span { font-size: 1.1rem; color: var(--ink); }
 .tile .photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
 .card:hover .tile .photo, .featured:hover .tile .photo { transform: scale(1.04); }
 .recipe-head > * { min-width: 0; }
-.thumbs { display: flex; gap: 8px; margin-top: 12px; overflow-x: auto; padding: 2px 2px 6px; }
-.thumb { flex: none; width: 64px; height: 64px; padding: 0; border: 2.5px solid transparent; border-radius: 14px; overflow: hidden; background: none; cursor: pointer; }
+.thumbs { display: grid; grid-template-columns: repeat(6, minmax(0, 64px)); gap: 8px; margin-top: 12px; padding: 2px 2px 6px; }
+.thumb { width: 100%; height: auto; aspect-ratio: 1 / 1; padding: 0; border: 2.5px solid transparent; border-radius: 14px; overflow: hidden; background: none; cursor: pointer; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .thumb:hover { border-color: var(--line); }
 .thumb[aria-pressed="true"] { border-color: var(--orange); }

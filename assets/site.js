@@ -42,7 +42,8 @@
       if (!b) return;
       main.src = b.dataset.src;
       main.alt = b.dataset.alt;
-      main.style.objectPosition = b.dataset.pos;
+      main.style.objectPosition = "50% 50%";
+      if (b.dataset.ar) main.parentElement.style.aspectRatio = b.dataset.ar;
       thumbs.querySelectorAll(".thumb").forEach(function (t) { t.setAttribute("aria-pressed", String(t === b)); });
     });
   }

@@ -48,6 +48,38 @@ def series_slug(name):
     return None
 
 
+def _asset_version():
+    import hashlib
+    h = hashlib.md5()
+    for f in ("assets/site.css", "assets/site.js"):
+        with open(os.path.join(ROOT, f), "rb") as fh:
+            h.update(fh.read())
+    return h.hexdigest()[:8]
+
+
+ASSET_V = _asset_version()
+
+
+def aspect(path):
+    """'w / h' of an image, so a big photo can be shown whole instead of cropped."""
+    if not Image:
+        return ""
+    try:
+        w, h = Image.open(os.path.join(ROOT, path)).size
+        if w / h < 0.7:          # very tall photos: show 7:10, cropping only a little
+            return "7 / 10"
+        if w / h > 1.34:
+            return "4 / 3"
+        return f"{w} / {h}"
+    except OSError:
+        return ""
+
+
+def tile_ar(r):
+    a = aspect(r["photos"][0]["src"]) if r.get("photos") else ""
+    return f' style="aspect-ratio:{a}"' if a else ""
+
+
 def size_attrs(path):
     """width/height attributes for an image, when Pillow is available."""
     if not Image:
@@ -164,12 +196,12 @@ def cats_line(r, prefix):
 def gallery(r, prefix):
     if not r.get("photos"):
         return doodle(r["doodle"]), ""
-    main = photo(r["photos"][0], prefix, id_="main-photo", eager=True)
+    main = photo(dict(r["photos"][0], pos="50% 50%"), prefix, id_="main-photo", eager=True)
     thumbs = ""
     if len(r["photos"]) > 1:
         thumbs = '<div class="thumbs" role="group" aria-label="More photos">' + "".join(
             f'<button type="button" class="thumb" data-src="{prefix}{esc(p["src"])}" data-alt="{esc(p["alt"])}" '
-            f'data-pos="{p.get("pos", "50% 50%")}" aria-pressed="{str(i == 0).lower()}" aria-label="Show photo {i + 1} of {len(r["photos"])}">'
+            f'data-pos="{p.get("pos", "50% 50%")}" data-ar="{aspect(p["src"])}" aria-pressed="{str(i == 0).lower()}" aria-label="Show photo {i + 1} of {len(r["photos"])}">'
             f'<img src="{prefix}{esc(p["src"].replace("photos/", "photos/thumbs/"))}" alt="" width="160" height="160" loading="lazy"></button>'
             for i, p in enumerate(r["photos"])) + "</div>"
     return main, thumbs
@@ -221,9 +253,9 @@ def head(title, desc, canonical, prefix, image, structured, og_type="website", n
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Gloock&family=Gochi+Hand&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{prefix}assets/site.css">
+<link rel="stylesheet" href="{prefix}assets/site.css?v={ASSET_V}">
 {structured}
-<script src="{prefix}assets/site.js" defer></script>
+<script src="{prefix}assets/site.js?v={ASSET_V}" defer></script>
 </head>
 <body>
 {FILTERS}
@@ -485,7 +517,7 @@ def build_recipe(r):
     <article>
       <div class="recipe-head">
         <div class="recipe-media">
-          <div class="tile big t-{r['tile']}">
+          <div class="tile big t-{r['tile']}"{tile_ar(r)}>
             <img class="badge" src="{prefix}logo.png" alt="" width="72" height="72">
             {main}<span class="note-tag">{esc(r['tag'])}</span>{photo_reel(r["reel"]) if r.get("reel") else ""}
           </div>
@@ -575,7 +607,7 @@ def build_post(r):
     <article>
       <div class="recipe-head">
         <div class="recipe-media">
-          <div class="tile big t-{r['tile']}">
+          <div class="tile big t-{r['tile']}"{tile_ar(r)}>
             <img class="badge" src="{prefix}logo.png" alt="" width="72" height="72">
             {main}<span class="note-tag">{esc(r['tag'])}</span>{photo_reel(r["reels"][-1]["url"]) if r.get("reels") else ""}
           </div>
