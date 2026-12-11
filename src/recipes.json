@@ -9,6 +9,89 @@
  },
  "recipes": [
   {
+   "slug": "marzipan-dupe-pecan-squares",
+   "title": "Marzipan Dupe Pecan Squares",
+   "seoTitle": "Marzipan Dupe Pecan Squares (No Bake, High Protein)",
+   "description": "No-bake better-for-you marzipan dupe pecan squares: a soft almond protein base, a dark chocolate top and a pecan on every square. Around 5g protein each.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 3,
+   "tile": "tan",
+   "tag": "No bake",
+   "pill": "~5g protein each",
+   "cats": [
+    "desserts",
+    "snacks",
+    "festive"
+   ],
+   "protein": 5,
+   "kcal": 146,
+   "per": "square",
+   "time": "20 min + chill until set",
+   "timeShort": "20 min + chill",
+   "prepMinutes": 20,
+   "makes": "Makes 16",
+   "category": "Dessert",
+   "keywords": [
+    "marzipan dupe",
+    "marzipan squares",
+    "pecan squares",
+    "no bake christmas dessert",
+    "high protein christmas treats",
+    "healthy marzipan"
+   ],
+   "intro": "For the marzipan lovers. It's not really marzipan, but this soft, almondy base gets you very close, with a dark chocolate top and a pecan on every square. No bake, and around 5g protein each.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "1 cup almond flour",
+      "3 tbsp protein powder",
+      "A pinch of salt",
+      "1/2 cup almond & cashew butter",
+      "1/4 tsp almond extract",
+      "1 tbsp almond milk, if needed"
+     ]
+    },
+    {
+     "name": "For the top",
+     "items": [
+      "100g dark chocolate",
+      "1 tbsp cashew butter",
+      "16 pecan halves"
+     ]
+    }
+   ],
+   "method": [
+    "Mix the almond flour, protein powder, salt, nut butter and almond extract into a dough. Add the almond milk only if it's too dry to hold together.",
+    "Press the dough into an even slab on baking paper.",
+    "Melt the dark chocolate with the cashew butter and spread it over the slab.",
+    "Press a pecan half on where each square will be, then chill until set.",
+    "Cut into 16 squares and keep them in the fridge."
+   ],
+   "tip": "The almond extract is what makes it taste like marzipan, so don't skip it. Mark the 16 squares lightly before adding the pecans so each one gets a pecan in the middle.",
+   "photos": [
+    {
+     "src": "photos/pecan-squares-1.jpg",
+     "alt": "A plate of marzipan dupe pecan squares with dark chocolate tops and a pecan on each"
+    },
+    {
+     "src": "photos/pecan-squares-2.jpg",
+     "alt": "Holding up a pecan square to show the soft almond base under the chocolate"
+    },
+    {
+     "src": "photos/pecan-squares-3.jpg",
+     "alt": "A pecan square from the side, showing the almond base and chocolate layer"
+    },
+    {
+     "src": "photos/pecan-squares-4.jpg",
+     "alt": "Close-up of the pecan on top of a chocolate-covered square"
+    }
+   ],
+   "datePublished": "2026-12-11",
+   "draft": false,
+   "igOrder": 0
+  },
+  {
    "slug": "christmas-tree-date-bark",
    "title": "Christmas Tree Date Bark",
    "seoTitle": "Christmas Tree Date Bark (No Bake)",
@@ -99,7 +182,8 @@
    ],
    "datePublished": "2026-12-09",
    "draft": false,
-   "igOrder": 0
+   "igOrder": 1,
+   "reel": "https://www.instagram.com/reel/DgvI8GHNVOU/"
   },
   {
    "slug": "gingerbread-cheesecake-bites",
@@ -174,7 +258,7 @@
    "datePublished": "2026-12-07",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgqAeMZNWzy/",
-   "igOrder": 1
+   "igOrder": 2
   },
   {
    "slug": "rice-paper-cinnamon-roll",
@@ -269,7 +353,7 @@
    "datePublished": "2026-12-04",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgdKnnSth28/",
-   "igOrder": 2
+   "igOrder": 3
   },
   {
    "slug": "rice-paper-almond-croissant",
@@ -359,7 +443,7 @@
    "datePublished": "2026-12-01",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dgagm1rtQip/",
-   "igOrder": 3
+   "igOrder": 4
   },
   {
    "slug": "chocolate-hazelnut-banana-roll",
@@ -436,7 +520,7 @@
    "datePublished": "2026-11-30",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgYDYkKNE0b/",
-   "igOrder": 4
+   "igOrder": 5
   },
   {
    "slug": "ferrero-rocher-pie",
@@ -528,7 +612,7 @@
    "shareFrom": "ferrero-2",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgAbOh4Nmim/",
-   "igOrder": 5
+   "igOrder": 6
   },
   {
    "kind": "post",
@@ -694,7 +778,7 @@
    ],
    "datePublished": "2026-11-22",
    "draft": false,
-   "igOrder": 14,
+   "igOrder": 15,
    "reels": [
     {
      "label": "Round 1: cottage cheese",
@@ -785,7 +869,7 @@
    "draft": false,
    "seriesOrder": 4,
    "reel": "https://www.instagram.com/p/Df5EZctNULE/",
-   "igOrder": 6,
+   "igOrder": 7,
    "carbs": 72,
    "fat": 18,
    "fibre": 4,
@@ -866,7 +950,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfSpDQBtFEp/",
-   "igOrder": 12,
+   "igOrder": 13,
    "prepMinutes": 10
   },
   {
@@ -1018,7 +1102,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfKljStNQ5x/",
-   "igOrder": 13,
+   "igOrder": 14,
    "prepMinutes": 30
   },
   {
@@ -1145,7 +1229,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/De14jdUNN3R/",
-   "igOrder": 16,
+   "igOrder": 17,
    "prepMinutes": 5
   },
   {
@@ -1202,7 +1286,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DeZdffmNx6r/",
-   "igOrder": 20,
+   "igOrder": 21,
    "prepMinutes": 10
   },
   {
@@ -1264,7 +1348,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dew8IJ3NnDQ/",
-   "igOrder": 17,
+   "igOrder": 18,
    "prepMinutes": 10
   },
   {
@@ -1334,7 +1418,7 @@
    "draft": false,
    "seriesOrder": 3.5,
    "reel": "https://www.instagram.com/p/De7NCGLtWd8/",
-   "igOrder": 15,
+   "igOrder": 16,
    "prepMinutes": 5
   },
   {
@@ -1396,7 +1480,7 @@
    "draft": false,
    "seriesOrder": 1,
    "reel": "https://www.instagram.com/p/DelxrvzN-Rm/",
-   "igOrder": 19
+   "igOrder": 20
   },
   {
    "slug": "pre-run-protein-toast",
@@ -1458,7 +1542,7 @@
    "draft": false,
    "seriesOrder": 2,
    "reel": "https://www.instagram.com/p/DerxHshtgRG/",
-   "igOrder": 18
+   "igOrder": 19
   },
   {
    "slug": "chocolate-apple-cups",
@@ -1524,7 +1608,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DffcmyctWRt/",
-   "igOrder": 11,
+   "igOrder": 12,
    "prepMinutes": 15
   },
   {
@@ -1598,7 +1682,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfh918pNc0T/",
-   "igOrder": 10,
+   "igOrder": 11,
    "prepMinutes": 5
   },
   {
@@ -1669,7 +1753,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfkdqpnt0gh/",
-   "igOrder": 9,
+   "igOrder": 10,
    "prepMinutes": 5
   },
   {
@@ -1748,7 +1832,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfnCxfHtmWs/",
-   "igOrder": 8,
+   "igOrder": 9,
    "prepMinutes": 10,
    "proteinNote": "from the yogurt",
    "pill": "11g protein with yogurt"
@@ -1822,7 +1906,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfpo0tatHTt/",
-   "igOrder": 7,
+   "igOrder": 8,
    "prepMinutes": 5,
    "cookMinutes": 15
   }
