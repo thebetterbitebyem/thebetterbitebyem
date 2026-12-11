@@ -10,9 +10,9 @@
  "recipes": [
   {
    "slug": "no-bake-pistachio-yule-log",
-   "title": "Pistachio Biscuit Cake Yule Log",
-   "seoTitle": "No-Bake Pistachio Biscuit Cake Yule Log (Lower-Sugar)",
-   "description": "A 5-ingredient no-bake pistachio biscuit cake yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives under dark chocolate bark. Around 15g sugar a serving.",
+   "title": "Pistachio Banana Pudding Yule Log",
+   "seoTitle": "No-Bake Pistachio Banana Pudding Yule Log (Lower-Sugar)",
+   "description": "A 5-ingredient no-bake pistachio banana pudding yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives under dark chocolate bark. Around 15g sugar a serving.",
    "series": "Festive Recipe Series",
    "seriesOrder": 7,
    "tile": "sage",
@@ -34,14 +34,14 @@
    "makes": "Serves about 12",
    "category": "Dessert",
    "keywords": [
-    "pistachio biscuit cake",
+    "pistachio banana pudding",
+    "banana pudding yule log",
     "no bake yule log",
     "pistachio yule log",
     "healthy yule log",
-    "lower sugar christmas dessert",
-    "biscuit cake yule log"
+    "lower sugar christmas dessert"
    ],
-   "intro": "A no-bake pistachio biscuit cake, shaped into a yule log, made with just 5 ingredients. Banana, no-added-sugar white chocolate and pistachio cream make the soft middle, with broken biscuits all the way through, under a dark chocolate bark. Keep it in the fridge for a pudding-like texture, or the freezer for a firmer, classic biscuit cake texture.",
+   "intro": "A no-bake pistachio banana pudding, shaped into a yule log, made with just 5 ingredients. Banana, no-added-sugar white chocolate and pistachio cream make the soft middle, with broken biscuits all the way through, under a dark chocolate bark. Keep it in the fridge for a pudding-like texture, or the freezer for a firmer, classic biscuit cake texture.",
    "groups": [
     {
      "name": null,
@@ -73,7 +73,7 @@
    "photos": [
     {
      "src": "photos/pistachio-yule-log-1.jpg",
-     "alt": "A pistachio biscuit cake yule log cut open to show the green pistachio middle, with chocolate bark and green trees on top"
+     "alt": "A pistachio banana pudding yule log cut open to show the green pistachio middle, with chocolate bark and green trees on top"
     },
     {
      "src": "photos/pistachio-yule-log-2.jpg",
@@ -81,7 +81,7 @@
     },
     {
      "src": "photos/pistachio-yule-log-3.jpg",
-     "alt": "A spoonful of the soft pistachio filling held up in front of the yule log"
+     "alt": "A spoonful of pistachio banana pudding with biscuit pieces, held up in front of the yule log"
     },
     {
      "src": "photos/pistachio-yule-log-4.jpg",
