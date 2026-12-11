@@ -9,6 +9,90 @@
  },
  "recipes": [
   {
+   "slug": "no-bake-pistachio-yule-log",
+   "title": "No-Bake Pistachio Yule Log",
+   "seoTitle": "No-Bake Pistachio Yule Log (Lower-Sugar Christmas Biscuit Cake)",
+   "description": "A 5-ingredient no-bake pistachio yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives, covered in dark chocolate bark. Around 15g sugar a slice.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 7,
+   "tile": "sage",
+   "tag": "No bake",
+   "pill": "~15g sugar a slice",
+   "cats": [
+    "desserts",
+    "festive"
+   ],
+   "protein": 5,
+   "kcal": 365,
+   "carbs": 33,
+   "fat": 21,
+   "fibre": 14,
+   "per": "slice",
+   "time": "20 min + freeze until firm",
+   "timeShort": "20 min + freeze",
+   "prepMinutes": 20,
+   "makes": "Makes about 12 slices",
+   "category": "Dessert",
+   "keywords": [
+    "no bake yule log",
+    "pistachio yule log",
+    "healthy yule log",
+    "lower sugar christmas dessert",
+    "biscuit cake yule log",
+    "pistachio christmas dessert"
+   ],
+   "intro": "A no-bake yule log with a soft pistachio middle, made with just 5 ingredients. The filling is banana, no-added-sugar white chocolate and pistachio cream with broken biscuits through it, and the bark is dark chocolate. Keep it in the fridge for a soft, pudding-like slice, or the freezer for a firm one like classic biscuit cake.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "400g ripe bananas (about 4, peeled)",
+      "400g no-added-sugar white chocolate, melted",
+      "100g Italian pistachio cream",
+      "300g lighter digestive biscuits, broken into pieces"
+     ]
+    },
+    {
+     "name": "For the bark",
+     "items": [
+      "Dark chocolate, melted, to cover",
+      "Decorations of your choice (I used chocolate trees, a snowman and a dusting of icing sugar)"
+     ]
+    }
+   ],
+   "method": [
+    "Blend the bananas and melted white chocolate until smooth, then add the pistachio cream and blend again.",
+    "Line a loaf tin with baking paper and pour in the mixture.",
+    "Push the broken biscuits into the mixture so they're spread all the way through.",
+    "Freeze until firm, then lift it out and unwrap it onto a plate.",
+    "Spoon the melted dark chocolate over the top and sides, then drag a fork along it to make the bark.",
+    "Decorate however you like."
+   ],
+   "tip": "Where you keep it changes the texture. In the fridge it's soft and pudding-like, so serve it with a spoon. In the freezer it sets firm, like a classic biscuit cake you can slice.",
+   "noteExtra": "Not counting the dark chocolate or decorations. Around 15g sugar a slice, roughly half a classic version made with regular white chocolate.",
+   "photos": [
+    {
+     "src": "photos/pistachio-yule-log-1.jpg",
+     "alt": "A no-bake pistachio yule log cut open to show the pistachio middle, with chocolate bark and green trees on top"
+    },
+    {
+     "src": "photos/pistachio-yule-log-2.jpg",
+     "alt": "The whole yule log from above, with chocolate bark, icing sugar snow, chocolate trees and a snowman"
+    },
+    {
+     "src": "photos/pistachio-yule-log-3.jpg",
+     "alt": "A spoonful of the soft pistachio filling held up in front of the yule log"
+    },
+    {
+     "src": "photos/pistachio-yule-log-4.jpg",
+     "alt": "The yule log broken open on a Christmas plate, with the pistachio filling spilling out"
+    }
+   ],
+   "datePublished": "2026-12-11",
+   "draft": false,
+   "igOrder": 0
+  },
+  {
    "slug": "marzipan-dupe-pecan-squares",
    "title": "Marzipan Dupe Pecan Squares",
    "seoTitle": "Marzipan Dupe Pecan Squares (No Bake, High Protein)",
@@ -89,7 +173,7 @@
    ],
    "datePublished": "2026-12-11",
    "draft": false,
-   "igOrder": 0
+   "igOrder": 1
   },
   {
    "slug": "christmas-tree-date-bark",
@@ -182,7 +266,7 @@
    ],
    "datePublished": "2026-12-09",
    "draft": false,
-   "igOrder": 1,
+   "igOrder": 2,
    "reel": "https://www.instagram.com/reel/DgvI8GHNVOU/"
   },
   {
@@ -258,7 +342,7 @@
    "datePublished": "2026-12-07",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgqAeMZNWzy/",
-   "igOrder": 2
+   "igOrder": 3
   },
   {
    "slug": "rice-paper-cinnamon-roll",
@@ -353,7 +437,7 @@
    "datePublished": "2026-12-04",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgdKnnSth28/",
-   "igOrder": 3
+   "igOrder": 4
   },
   {
    "slug": "rice-paper-almond-croissant",
@@ -443,7 +527,7 @@
    "datePublished": "2026-12-01",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dgagm1rtQip/",
-   "igOrder": 4
+   "igOrder": 5
   },
   {
    "slug": "chocolate-hazelnut-banana-roll",
@@ -520,7 +604,7 @@
    "datePublished": "2026-11-30",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgYDYkKNE0b/",
-   "igOrder": 5
+   "igOrder": 6
   },
   {
    "slug": "ferrero-rocher-pie",
@@ -612,7 +696,7 @@
    "shareFrom": "ferrero-2",
    "draft": false,
    "reel": "https://www.instagram.com/p/DgAbOh4Nmim/",
-   "igOrder": 6
+   "igOrder": 7
   },
   {
    "kind": "post",
@@ -778,7 +862,7 @@
    ],
    "datePublished": "2026-11-22",
    "draft": false,
-   "igOrder": 15,
+   "igOrder": 16,
    "reels": [
     {
      "label": "Round 1: cottage cheese",
@@ -869,7 +953,7 @@
    "draft": false,
    "seriesOrder": 4,
    "reel": "https://www.instagram.com/p/Df5EZctNULE/",
-   "igOrder": 7,
+   "igOrder": 8,
    "carbs": 72,
    "fat": 18,
    "fibre": 4,
@@ -950,7 +1034,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfSpDQBtFEp/",
-   "igOrder": 13,
+   "igOrder": 14,
    "prepMinutes": 10
   },
   {
@@ -1102,7 +1186,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfKljStNQ5x/",
-   "igOrder": 14,
+   "igOrder": 15,
    "prepMinutes": 30
   },
   {
@@ -1229,7 +1313,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/De14jdUNN3R/",
-   "igOrder": 17,
+   "igOrder": 18,
    "prepMinutes": 5
   },
   {
@@ -1286,7 +1370,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DeZdffmNx6r/",
-   "igOrder": 21,
+   "igOrder": 22,
    "prepMinutes": 10
   },
   {
@@ -1348,7 +1432,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dew8IJ3NnDQ/",
-   "igOrder": 18,
+   "igOrder": 19,
    "prepMinutes": 10
   },
   {
@@ -1418,7 +1502,7 @@
    "draft": false,
    "seriesOrder": 3.5,
    "reel": "https://www.instagram.com/p/De7NCGLtWd8/",
-   "igOrder": 16,
+   "igOrder": 17,
    "prepMinutes": 5
   },
   {
@@ -1480,7 +1564,7 @@
    "draft": false,
    "seriesOrder": 1,
    "reel": "https://www.instagram.com/p/DelxrvzN-Rm/",
-   "igOrder": 20
+   "igOrder": 21
   },
   {
    "slug": "pre-run-protein-toast",
@@ -1542,7 +1626,7 @@
    "draft": false,
    "seriesOrder": 2,
    "reel": "https://www.instagram.com/p/DerxHshtgRG/",
-   "igOrder": 19
+   "igOrder": 20
   },
   {
    "slug": "chocolate-apple-cups",
@@ -1608,7 +1692,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DffcmyctWRt/",
-   "igOrder": 12,
+   "igOrder": 13,
    "prepMinutes": 15
   },
   {
@@ -1682,7 +1766,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfh918pNc0T/",
-   "igOrder": 11,
+   "igOrder": 12,
    "prepMinutes": 5
   },
   {
@@ -1753,7 +1837,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfkdqpnt0gh/",
-   "igOrder": 10,
+   "igOrder": 11,
    "prepMinutes": 5
   },
   {
@@ -1832,7 +1916,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/DfnCxfHtmWs/",
-   "igOrder": 9,
+   "igOrder": 10,
    "prepMinutes": 10,
    "proteinNote": "from the yogurt",
    "pill": "11g protein with yogurt"
@@ -1906,7 +1990,7 @@
    "datePublished": "2026-11-22",
    "draft": false,
    "reel": "https://www.instagram.com/p/Dfpo0tatHTt/",
-   "igOrder": 8,
+   "igOrder": 9,
    "prepMinutes": 5,
    "cookMinutes": 15
   }
