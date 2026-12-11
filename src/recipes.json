@@ -10,14 +10,14 @@
  "recipes": [
   {
    "slug": "no-bake-pistachio-yule-log",
-   "title": "No-Bake Pistachio Yule Log",
-   "seoTitle": "No-Bake Pistachio Yule Log (Lower-Sugar Christmas Biscuit Cake)",
-   "description": "A 5-ingredient no-bake pistachio yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives, covered in dark chocolate bark. Around 15g sugar a slice.",
+   "title": "Pistachio Biscuit Cake Yule Log",
+   "seoTitle": "No-Bake Pistachio Biscuit Cake Yule Log (Lower-Sugar)",
+   "description": "A 5-ingredient no-bake pistachio biscuit cake yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives under dark chocolate bark. Around 15g sugar a serving.",
    "series": "Festive Recipe Series",
    "seriesOrder": 7,
    "tile": "sage",
    "tag": "No bake",
-   "pill": "~15g sugar a slice",
+   "pill": "~15g sugar a serving",
    "cats": [
     "desserts",
     "festive"
@@ -27,21 +27,21 @@
    "carbs": 33,
    "fat": 21,
    "fibre": 14,
-   "per": "slice",
+   "per": "serving",
    "time": "20 min + freeze until firm",
    "timeShort": "20 min + freeze",
    "prepMinutes": 20,
-   "makes": "Makes about 12 slices",
+   "makes": "Serves about 12",
    "category": "Dessert",
    "keywords": [
+    "pistachio biscuit cake",
     "no bake yule log",
     "pistachio yule log",
     "healthy yule log",
     "lower sugar christmas dessert",
-    "biscuit cake yule log",
-    "pistachio christmas dessert"
+    "biscuit cake yule log"
    ],
-   "intro": "A no-bake yule log with a soft pistachio middle, made with just 5 ingredients. The filling is banana, no-added-sugar white chocolate and pistachio cream with broken biscuits through it, and the bark is dark chocolate. Keep it in the fridge for a soft, pudding-like slice, or the freezer for a firm one like classic biscuit cake.",
+   "intro": "A no-bake pistachio biscuit cake, shaped into a yule log, made with just 5 ingredients. Banana, no-added-sugar white chocolate and pistachio cream make the soft middle, with broken biscuits all the way through, under a dark chocolate bark. Keep it in the fridge for a pudding-like texture, or the freezer for a firmer, classic biscuit cake texture.",
    "groups": [
     {
      "name": null,
@@ -68,12 +68,12 @@
     "Spoon the melted dark chocolate over the top and sides, then drag a fork along it to make the bark.",
     "Decorate however you like."
    ],
-   "tip": "Where you keep it changes the texture. In the fridge it's soft and pudding-like, so serve it with a spoon. In the freezer it sets firm, like a classic biscuit cake you can slice.",
-   "noteExtra": "Not counting the dark chocolate or decorations. Around 15g sugar a slice, roughly half a classic version made with regular white chocolate.",
+   "tip": "Where you keep it changes the texture. In the fridge it's soft and pudding-like, so serve it with a spoon. In the freezer it firms up to a classic biscuit cake texture.",
+   "noteExtra": "Not counting the dark chocolate or decorations. Around 15g sugar a serving, roughly half a classic version made with regular white chocolate.",
    "photos": [
     {
      "src": "photos/pistachio-yule-log-1.jpg",
-     "alt": "A no-bake pistachio yule log cut open to show the pistachio middle, with chocolate bark and green trees on top"
+     "alt": "A pistachio biscuit cake yule log cut open to show the green pistachio middle, with chocolate bark and green trees on top"
     },
     {
      "src": "photos/pistachio-yule-log-2.jpg",
