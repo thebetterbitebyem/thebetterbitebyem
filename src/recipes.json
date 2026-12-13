@@ -93,6 +93,89 @@
    "igOrder": 0
   },
   {
+   "slug": "chocolate-christmas-trees",
+   "title": "Chocolate Christmas Trees",
+   "seoTitle": "Chocolate Christmas Trees (No Bake, Fruit & Nut)",
+   "description": "Easy no-bake chocolate Christmas trees: a tree silicone mould filled with blueberries, raspberries, pomegranate & pistachios or hazelnuts & dried cranberries, covered in melted chocolate.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 4,
+   "tile": "sage",
+   "tag": "No bake",
+   "pill": "Fill them your way",
+   "cats": [
+    "desserts",
+    "snacks",
+    "festive"
+   ],
+   "protein": null,
+   "kcal": null,
+   "per": "tree",
+   "time": "15 min + chill until set",
+   "timeShort": "15 min + chill",
+   "prepMinutes": 15,
+   "makes": "Makes 4 trees",
+   "category": "Dessert",
+   "keywords": [
+    "chocolate christmas trees",
+    "no bake christmas treats",
+    "chocolate covered fruit",
+    "christmas tree silicone mould recipe",
+    "easy christmas dessert",
+    "homemade christmas gifts"
+   ],
+   "intro": "Who knew fruit and chocolate could look so pretty? Fill a Christmas tree mould with berries, pomegranate or nuts, spoon melted chocolate over the top, chill and pop them out. No bake, four easy steps, and they make a cute homemade Christmas gift too.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "A Christmas tree silicone mould",
+      "About 150g chocolate, melted"
+     ]
+    },
+    {
+     "name": "Fillings (mix & match)",
+     "items": [
+      "Blueberries",
+      "Raspberries",
+      "Pomegranate seeds & pistachios",
+      "Hazelnuts & dried cranberries"
+     ]
+    },
+    {
+     "name": "Optional",
+     "items": [
+      "Desiccated coconut, for a snowy effect"
+     ]
+    }
+   ],
+   "method": [
+    "Fill each tree in the mould with fruit or nuts.",
+    "Spoon the melted chocolate over to cover.",
+    "(Optional) Sprinkle with coconut for a snowy effect, then chill until set.",
+    "Pop them out, flip them over and enjoy."
+   ],
+   "tip": "Fill them your way. I made one of each: blueberry, raspberry, pomegranate & pistachio, and hazelnut & dried cranberry. Keep them in the fridge, as the fruit is fresh.",
+   "photos": [
+    {
+     "src": "photos/chocolate-christmas-trees-1.jpg",
+     "alt": "Four chocolate Christmas trees filled with pomegranate, hazelnuts, blueberries and raspberries on a festive village plate",
+     "pos": "50% 40%"
+    },
+    {
+     "src": "photos/chocolate-christmas-trees-2.jpg",
+     "alt": "Holding up a hazelnut and cranberry chocolate Christmas tree, with the pomegranate, blueberry and raspberry trees on the plate behind"
+    },
+    {
+     "src": "photos/chocolate-christmas-trees-3.jpg",
+     "alt": "A bitten pomegranate and pistachio chocolate tree, showing the fruit and nuts inside the chocolate"
+    }
+   ],
+   "datePublished": "2026-12-13",
+   "draft": false,
+   "igOrder": -1,
+   "reel": null
+  },
+  {
    "slug": "marzipan-dupe-pecan-squares",
    "title": "Marzipan Dupe Pecan Squares",
    "seoTitle": "Marzipan Dupe Pecan Squares (No Bake, High Protein)",
