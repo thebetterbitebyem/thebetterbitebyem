@@ -39,7 +39,7 @@
     "protein pudding",
     "healthy christmas breakfast"
    ],
-   "intro": "This Christmas breakfast pudding has a secret ingredient… and no, it doesn't include oats. It's chestnuts! Chestnut purée makes it thick and creamy with no cream at all, and with cashew butter and vanilla protein powder it comes to about 16g protein a jar. Top it with coconut snow and a few mini gingerbread men and it's Christmas morning in a jar.",
+   "intro": "This Christmas breakfast pudding has a secret ingredient… and no, it doesn't include oats. It's chestnuts! Chestnut purée makes it thick and creamy with no cream at all, and chestnuts are naturally low in fat compared with most nuts. With cashew butter and vanilla protein powder it comes to about 16g protein a jar. Top it with coconut snow and a few mini gingerbread men and it's Christmas morning in a jar.",
    "groups": [
     {
      "name": null,
@@ -64,7 +64,7 @@
     "Spoon into a jar.",
     "Top with the coconut snow and the gingerbread men."
    ],
-   "tip": "Chestnuts are naturally low in fat compared with most nuts, so the purée gives you a creamy base without any cream. The ~270 kcal and ~16g protein are for the pudding itself, not counting the gingerbread.",
+   "tip": "I like it with a bit of texture, a bit like overnight oats. If you'd rather it smooth, blitz everything together in a blender.",
    "photos": [
     {
      "src": "photos/snowy-chestnut-pudding-1.jpg",
@@ -82,7 +82,7 @@
    "datePublished": "2026-12-16",
    "draft": false,
    "igOrder": -2,
-   "reel": null
+   "reel": "https://www.instagram.com/reel/Dg-pTO5tqCw/"
   },
   {
    "slug": "no-bake-pistachio-yule-log",
