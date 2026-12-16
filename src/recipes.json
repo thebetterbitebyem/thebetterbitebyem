@@ -9,6 +9,82 @@
  },
  "recipes": [
   {
+   "slug": "snowy-chestnut-breakfast-pudding",
+   "title": "Snowy Chestnut Breakfast Pudding",
+   "seoTitle": "Snowy Chestnut Breakfast Pudding (High Protein, No Oats)",
+   "description": "A no-bake, high-protein Christmas breakfast pudding made with chestnut purée instead of oats: thick and creamy, about 16g protein a jar, topped with coconut snow and mini gingerbread men.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 5,
+   "tile": "cream",
+   "tag": "No bake",
+   "pill": "~16g protein a jar",
+   "cats": [
+    "breakfast",
+    "desserts",
+    "festive"
+   ],
+   "protein": 16,
+   "kcal": 270,
+   "per": "jar",
+   "time": "5 min",
+   "timeShort": "5 min",
+   "prepMinutes": 5,
+   "makes": "Makes 1 jar",
+   "category": "Breakfast",
+   "keywords": [
+    "chestnut breakfast pudding",
+    "high protein christmas breakfast",
+    "chestnut puree recipe",
+    "no oats breakfast pudding",
+    "protein pudding",
+    "healthy christmas breakfast"
+   ],
+   "intro": "This Christmas breakfast pudding has a secret ingredient… and no, it doesn't include oats. It's chestnuts! Chestnut purée makes it thick and creamy with no cream at all, and with cashew butter and vanilla protein powder it comes to about 16g protein a jar. Top it with coconut snow and a few mini gingerbread men and it's Christmas morning in a jar.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "100g chestnut purée (half a 200g pouch)",
+      "1 heaped tbsp cashew butter",
+      "1 scoop vanilla protein powder",
+      "1 tbsp milk of your choice, plus more if needed"
+     ]
+    },
+    {
+     "name": "To top",
+     "items": [
+      "1 tsp desiccated coconut",
+      "3 mini gingerbread biscuits"
+     ]
+    }
+   ],
+   "method": [
+    "Mix the chestnut purée, cashew butter and protein powder.",
+    "Add the milk and mix until smooth, adding a little more if needed.",
+    "Spoon into a jar.",
+    "Top with the coconut snow and the gingerbread men."
+   ],
+   "tip": "Chestnuts are naturally low in fat compared with most nuts, so the purée gives you a creamy base without any cream. The ~270 kcal and ~16g protein are for the pudding itself, not counting the gingerbread.",
+   "photos": [
+    {
+     "src": "photos/snowy-chestnut-pudding-1.jpg",
+     "alt": "A gingerbread man standing in a spoonful of coconut-topped chestnut pudding, lifted out of the jar"
+    },
+    {
+     "src": "photos/snowy-chestnut-pudding-2.jpg",
+     "alt": "A jar of chestnut pudding from the side, showing the thick creamy layers under coconut snow"
+    },
+    {
+     "src": "photos/snowy-chestnut-pudding-3.jpg",
+     "alt": "Mini gingerbread men in coconut snow on top of the pudding, seen from above"
+    }
+   ],
+   "datePublished": "2026-12-16",
+   "draft": false,
+   "igOrder": -2,
+   "reel": null
+  },
+  {
    "slug": "no-bake-pistachio-yule-log",
    "title": "Pistachio Banana Pudding Yule Log",
    "seoTitle": "No-Bake Pistachio Banana Pudding Yule Log (Lower-Sugar)",
