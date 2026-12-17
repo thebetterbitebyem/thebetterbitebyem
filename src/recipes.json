@@ -9,6 +9,91 @@
  },
  "recipes": [
   {
+   "slug": "gooey-chocolate-chestnut-cake",
+   "title": "Gooey Chocolate Chestnut Cake",
+   "seoTitle": "Gooey Chocolate Chestnut Cake (5 Ingredients)",
+   "description": "A gooey, brownie-like Christmas cake with just 5 ingredients. The magic ingredient is a whole tin of crème de marrons. About 15 slices, around 370 kcal each.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 6,
+   "tile": "cream",
+   "tag": "Gooey middle",
+   "pill": "Just 5 ingredients",
+   "cats": [
+    "desserts",
+    "festive"
+   ],
+   "protein": null,
+   "kcal": 370,
+   "per": "slice",
+   "time": "Bake 30 min at 180°C",
+   "timeShort": "30 min bake",
+   "prepMinutes": 10,
+   "cookMinutes": 30,
+   "makes": "Makes about 15 slices",
+   "category": "Dessert",
+   "keywords": [
+    "chocolate chestnut cake",
+    "creme de marrons cake",
+    "5 ingredient chocolate cake",
+    "gooey chocolate cake",
+    "christmas chocolate cake",
+    "flourless style chocolate cake"
+   ],
+   "intro": "This Christmas cake is basically a giant gooey brownie: crackly on top and gooey in the middle, with just 5 ingredients. The magic ingredient is a whole tin of Clément Faugier crème de marrons, which makes it rich and fudgy. Dust it with icing sugar snow, add a little snowman and it's ready for the Christmas table.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "430g dark chocolate",
+      "170g slightly salted butter",
+      "1 tin (500g) Clément Faugier crème de marrons",
+      "4 large eggs",
+      "60g plain flour"
+     ]
+    },
+    {
+     "name": "To decorate",
+     "items": [
+      "Icing sugar",
+      "White chocolate pearls"
+     ]
+    }
+   ],
+   "method": [
+    "Melt the chocolate and butter together, then stir in the flour.",
+    "Mix in the whole tin of crème de marrons.",
+    "Add the eggs and mix until smooth and glossy.",
+    "Pour into a lined tin and bake at 180°C for 30 minutes, covered with foil.",
+    "Leave to cool, then dust with icing sugar snow and decorate."
+   ],
+   "tip": "Keep it covered with foil while it bakes so the top doesn't burn.",
+   "photos": [
+    {
+     "src": "photos/gooey-chocolate-chestnut-cake-1.jpg",
+     "alt": "A slice of gooey chocolate chestnut cake held up in front of the cake, with a little snowman on top"
+    },
+    {
+     "src": "photos/gooey-chocolate-chestnut-cake-2.jpg",
+     "alt": "The whole chocolate chestnut cake dusted with icing sugar snow and topped with a snowman"
+    },
+    {
+     "src": "photos/gooey-chocolate-chestnut-cake-3.jpg",
+     "alt": "Close-up of the gooey, brownie-like middle of a slice"
+    },
+    {
+     "src": "photos/gooey-chocolate-chestnut-cake-4.jpg",
+     "alt": "The cut chocolate chestnut cake with a snowman and white chocolate pearls on top"
+    }
+   ],
+   "wide": {
+    "src": "photos/gooey-chocolate-chestnut-cake-2.jpg",
+    "alt": "The whole chocolate chestnut cake dusted with icing sugar snow and topped with a snowman"
+   },
+   "datePublished": "2026-12-17",
+   "draft": false,
+   "igOrder": -3
+  },
+  {
    "slug": "snowy-chestnut-breakfast-pudding",
    "title": "Snowy Chestnut Breakfast Pudding",
    "seoTitle": "Snowy Chestnut Breakfast Pudding (High Protein, No Oats)",
