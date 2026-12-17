@@ -12,7 +12,7 @@
    "slug": "gooey-chocolate-chestnut-cake",
    "title": "Gooey Chocolate Chestnut Cake",
    "seoTitle": "Gooey Chocolate Chestnut Cake (5 Ingredients)",
-   "description": "A gooey, brownie-like Christmas cake with just 5 ingredients. The magic ingredient is a whole tin of crème de marrons. About 15 slices, around 370 kcal each.",
+   "description": "A gooey, brownie-like Christmas cake with just 5 ingredients. The magic ingredient is a whole tin of crème de marrons. About 15 slices, around 360 kcal each.",
    "series": "Festive Recipe Series",
    "seriesOrder": 6,
    "tile": "cream",
@@ -23,7 +23,7 @@
     "festive"
    ],
    "protein": null,
-   "kcal": 370,
+   "kcal": 360,
    "per": "slice",
    "time": "Bake 30 min at 180°C",
    "timeShort": "30 min bake",
@@ -45,7 +45,7 @@
      "name": null,
      "items": [
       "430g dark chocolate",
-      "170g slightly salted butter",
+      "150g slightly salted butter",
       "1 tin (500g) Clément Faugier crème de marrons",
       "4 large eggs",
       "60g plain flour"
