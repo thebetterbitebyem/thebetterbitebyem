@@ -9,6 +9,92 @@
  },
  "recipes": [
   {
+   "slug": "almond-croissant-balls",
+   "title": "Almond Croissant Balls",
+   "seoTitle": "No-Bake Almond Croissant Balls (~5g Protein Each)",
+   "description": "No-bake almond croissant balls that taste just like an almond croissant: soft and nutty inside, rolled in sliced almonds and icing sugar snow. Makes about 20, around 5g protein each.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 7,
+   "tile": "butter",
+   "tag": "No bake",
+   "pill": "~5g protein each",
+   "cats": [
+    "snacks",
+    "desserts",
+    "festive"
+   ],
+   "protein": 5,
+   "kcal": 110,
+   "per": "ball",
+   "time": "20 min, no bake",
+   "timeShort": "20 min, no bake",
+   "prepMinutes": 20,
+   "makes": "Makes about 20",
+   "category": "Snack",
+   "keywords": [
+    "almond croissant balls",
+    "no bake protein balls",
+    "almond protein balls",
+    "christmas protein balls",
+    "almond croissant bites",
+    "healthy christmas snacks"
+   ],
+   "intro": "These no-bake almond croissant balls taste just like an almond croissant: soft and nutty inside, rolled in sliced almonds and dusted with icing sugar snow. They're made with almond flour, protein powder and almond and cashew butter, with a little almond extract for that bakery flavour. No oven needed, and each one has around 5g protein.",
+   "groups": [
+    {
+     "name": null,
+     "items": [
+      "1 1/3 cups almond flour",
+      "1/4 cup protein powder",
+      "A pinch of salt",
+      "2/3 cup almond and cashew butter",
+      "1/2 tsp almond extract",
+      "1–2 tbsp almond milk"
+     ]
+    },
+    {
+     "name": "To coat",
+     "items": [
+      "Sliced almonds",
+      "Icing sugar"
+     ]
+    }
+   ],
+   "method": [
+    "Mix the almond flour, protein powder and salt in a bowl.",
+    "Add the almond and cashew butter and the almond extract, then mix into a dough. Add a splash of almond milk if it's too dry.",
+    "Roll into about 20 balls.",
+    "Roll each ball in sliced almonds, then dust with icing sugar snow.",
+    "Keep them in the fridge."
+   ],
+   "tip": "The almond extract is what gives them the almond croissant flavour, so don't skip it.",
+   "photos": [
+    {
+     "src": "photos/almond-croissant-balls-1.jpg",
+     "alt": "An almond croissant ball topped with sliced almonds and icing sugar, held up over a blue bowl"
+    },
+    {
+     "src": "photos/almond-croissant-balls-2.jpg",
+     "alt": "A bitten almond croissant ball showing the soft, nutty inside"
+    },
+    {
+     "src": "photos/almond-croissant-balls-3.jpg",
+     "alt": "A snowflake bowl full of almond croissant balls with a gold spoon"
+    },
+    {
+     "src": "photos/almond-croissant-balls-4.jpg",
+     "alt": "Close-up of an almond croissant ball with sliced almonds and icing sugar snow"
+    }
+   ],
+   "wide": {
+    "src": "photos/almond-croissant-balls-4.jpg",
+    "alt": "Close-up of an almond croissant ball with sliced almonds and icing sugar snow"
+   },
+   "datePublished": "2026-12-20",
+   "draft": false,
+   "igOrder": -4
+  },
+  {
    "slug": "gooey-chocolate-chestnut-cake",
    "title": "Gooey Chocolate Chestnut Cake",
    "seoTitle": "Gooey Chocolate Chestnut Cake (5 Ingredients)",
