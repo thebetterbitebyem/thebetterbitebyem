@@ -261,7 +261,7 @@
    "seoTitle": "No-Bake Pistachio Banana Pudding Yule Log (Lower-Sugar)",
    "description": "A 5-ingredient no-bake pistachio banana pudding yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives under dark chocolate bark. Around 15g sugar a serving.",
    "series": "Festive Recipe Series",
-   "seriesOrder": 7,
+   "seriesOrder": 8,
    "tile": "sage",
    "tag": "No bake",
    "pill": "~15g sugar a serving",
@@ -315,7 +315,7 @@
     "Spoon the melted dark chocolate over the top and sides, then drag a fork along it to make the bark.",
     "Decorate however you like."
    ],
-   "tip": "Where you keep it changes the texture. In the fridge it's soft and pudding-like, so serve it with a spoon. In the freezer it firms up to a classic biscuit cake texture.",
+   "tip": "Pro tip: keep it in the fridge for a soft, pudding-like texture, or in the freezer for a classic biscuit cake texture.",
    "noteExtra": "Not counting the dark chocolate or decorations. Around 15g sugar a serving, roughly half a classic version made with regular white chocolate.",
    "photos": [
     {
@@ -336,8 +336,8 @@
     }
    ],
    "datePublished": "2026-12-11",
-   "draft": true,
-   "igOrder": 0
+   "draft": false,
+   "igOrder": -5
   },
   {
    "slug": "chocolate-christmas-trees",
