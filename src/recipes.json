@@ -258,13 +258,13 @@
   {
    "slug": "no-bake-pistachio-yule-log",
    "title": "Pistachio Banana Pudding Yule Log",
-   "seoTitle": "No-Bake Pistachio Banana Pudding Yule Log (Lower-Sugar)",
-   "description": "A 5-ingredient no-bake pistachio banana pudding yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives under dark chocolate bark. Around 15g sugar a serving.",
+   "seoTitle": "No-Bake Pistachio Banana Pudding Yule Log (5 Ingredients)",
+   "description": "A 5-ingredient no-bake pistachio banana pudding yule log: banana, no-added-sugar white chocolate, pistachio cream and lighter digestives under dark chocolate bark.",
    "series": "Festive Recipe Series",
    "seriesOrder": 8,
    "tile": "sage",
    "tag": "No bake",
-   "pill": "~15g sugar a serving",
+   "pill": "5 ingredients · no bake",
    "cats": [
     "desserts",
     "festive"
@@ -316,7 +316,7 @@
     "Decorate however you like."
    ],
    "tip": "Pro tip: keep it in the fridge for a soft, pudding-like texture, or in the freezer for a classic biscuit cake texture.",
-   "noteExtra": "Not counting the dark chocolate or decorations. Around 15g sugar a serving, roughly half a classic version made with regular white chocolate.",
+   "noteExtra": "Not counting the dark chocolate or decorations.",
    "photos": [
     {
      "src": "photos/pistachio-yule-log-1.jpg",
