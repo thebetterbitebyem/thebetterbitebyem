@@ -135,8 +135,10 @@ def page_url(r):
 
 
 def portions(r):
-    digits = "".join(c for c in r["makes"] if c.isdigit())
-    n = int(digits) if digits else 1
+    nums = [int(x) for x in re.findall(r"\d+", r["makes"])]
+    if len(nums) >= 2:   # a range, e.g. "Makes 12 big or 16 smaller" -> "12-16 truffles"
+        return f"{nums[0]}-{nums[1]} {r['per']}s"
+    n = nums[0] if nums else 1
     return f"{n} {r['per']}{'s' if n > 1 else ''}"
 
 
