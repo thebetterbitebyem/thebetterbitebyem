@@ -12,7 +12,7 @@
    "slug": "healthier-ferrero-rocher-truffles",
    "title": "Healthier Ferrero Rocher Truffles",
    "seoTitle": "Healthier Homemade Ferrero Rocher Truffles (No Bake)",
-   "description": "No-bake healthier Ferrero Rocher truffles: a hazelnut in protein chocolate spread, inside a date and hazelnut ball, coated in crunchy dark chocolate.",
+   "description": "No-bake healthier Ferrero Rocher truffles: a hazelnut in choc hazelnut protein spread, inside a date and hazelnut ball, coated in crunchy dark chocolate.",
    "series": "Festive Recipe Series",
    "seriesOrder": 9,
    "tile": "tan",
@@ -39,12 +39,12 @@
     "date truffles",
     "homemade edible gifts"
    ],
-   "intro": "Homemade Ferrero Rocher truffles, made a little healthier and wrapped in gold foil so they're ready to give as gifts. Each one hides a whole hazelnut wrapped in protein chocolate spread, inside a soft no-bake ball of dates, hazelnut butter and cocoa, all coated in dark chocolate with chopped hazelnuts for the crunch.",
+   "intro": "Homemade Ferrero Rocher truffles, made a little healthier and wrapped in gold foil so they're ready to give as gifts. Each one hides a whole hazelnut wrapped in chocolate hazelnut protein spread, inside a soft no-bake ball of dates, hazelnut butter and cocoa, all coated in dark chocolate with chopped hazelnuts for the crunch.",
    "groups": [
     {
      "name": "For the centres",
      "items": [
-      "50g any protein choc spread (I used Vilgain)",
+      "50g any choc hazelnut protein spread (I used Vilgain)",
       "12-16 whole hazelnuts (from the 150g)"
      ]
     },
@@ -66,35 +66,44 @@
     }
    ],
    "method": [
-    "Roll a little protein chocolate spread around each whole hazelnut, then freeze.",
+    "Roll a little chocolate hazelnut protein spread around each whole hazelnut, then freeze.",
     "Blend the dates, hazelnut butter, cocoa powder and salt into a dough.",
     "Wrap the dough around each frozen centre to make 12 big or 16 smaller balls.",
     "Chop the rest of the hazelnuts.",
     "Melt the dark chocolate, stir in the chopped hazelnuts and coat each ball.",
     "Chill until set, then wrap in gold foil."
    ],
-   "tip": "Any protein chocolate spread works for the centres (I used Vilgain). Wrapped in gold foil, they make the easiest homemade gift.",
+   "tip": "Any chocolate hazelnut protein spread works for the centres (I used Vilgain). Wrapped in gold foil, they make the easiest homemade gift.",
    "photos": [
     {
      "src": "photos/healthier-ferrero-rocher-truffles-1.jpg",
-     "alt": "A healthier Ferrero Rocher truffle cut in half to show the whole hazelnut and protein chocolate spread inside, held over gold-wrapped truffles"
+     "alt": "A healthier Ferrero Rocher truffle cut in half to show the whole hazelnut and chocolate hazelnut protein spread inside, held over gold-wrapped truffles"
     },
     {
      "src": "photos/healthier-ferrero-rocher-truffles-2.jpg",
-     "alt": "Two truffle halves on a plate showing the hazelnut centres, with gold foil truffles behind"
+     "alt": "A plate of homemade Ferrero Rocher truffles wrapped in gold foil, ready to give as gifts"
     },
     {
      "src": "photos/healthier-ferrero-rocher-truffles-3.jpg",
+     "alt": "A plate of the truffles before wrapping, coated in dark chocolate with crunchy chopped hazelnuts"
+    },
+    {
+     "src": "photos/healthier-ferrero-rocher-truffles-4.jpg",
+     "alt": "Two truffle halves on a plate showing the hazelnut centres, with gold foil truffles behind"
+    },
+    {
+     "src": "photos/healthier-ferrero-rocher-truffles-5.jpg",
      "alt": "A truffle half held up over a plate of gold foil-wrapped truffles"
     }
    ],
    "wide": {
-    "src": "photos/healthier-ferrero-rocher-truffles-2.jpg",
+    "src": "photos/healthier-ferrero-rocher-truffles-4.jpg",
     "alt": "Two truffle halves on a plate showing the hazelnut centres, with gold foil truffles behind"
    },
    "datePublished": "2026-12-26",
    "draft": false,
-   "igOrder": -6
+   "igOrder": -6,
+   "reel": "https://www.instagram.com/reel/DhaheBVNl6A/"
   },
   {
    "slug": "almond-croissant-balls",
