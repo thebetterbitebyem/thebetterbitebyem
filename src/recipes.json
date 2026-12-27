@@ -9,6 +9,95 @@
  },
  "recipes": [
   {
+   "slug": "protein-chickpea-cookie-dough",
+   "title": "Protein Chickpea Cookie Dough",
+   "seoTitle": "High Protein Chickpea Cookie Dough (No Bake, 35g Protein)",
+   "description": "High protein cookie dough made with chickpeas: 35g protein a bowl, no eggs or baking, with dark choc and pistachio and cranberry festive sprinkles.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 10,
+   "tile": "butter",
+   "tag": "No bake",
+   "pill": "35g protein · no bake",
+   "cats": [
+    "breakfast",
+    "snacks",
+    "desserts",
+    "festive"
+   ],
+   "protein": 35,
+   "kcal": null,
+   "per": "bowl",
+   "time": "10 min",
+   "timeShort": "10 min",
+   "prepMinutes": 10,
+   "makes": "Serves 1",
+   "category": "Dessert",
+   "keywords": [
+    "protein cookie dough",
+    "chickpea cookie dough",
+    "high protein cookie dough",
+    "edible cookie dough",
+    "no bake cookie dough",
+    "cookie dough balls"
+   ],
+   "intro": "Cookie dough you can eat by the bowl. It's made with chickpeas, so one bowl has about 35g protein and plenty of fibre, with no eggs and no baking. Blend the base, fold in dark chocolate, then top it with festive sprinkles made from blitzed pistachios and cranberries. Or roll it into 8-10 cookie dough balls for snacks.",
+   "groups": [
+    {
+     "name": "For the cookie dough",
+     "items": [
+      "1/2 can chickpeas (about 120g), drained & skins off",
+      "2 tbsp almond flour",
+      "12g vanilla protein powder",
+      "1/4 cup cashew butter",
+      "1 tbsp maple syrup",
+      "1/2 tsp vanilla extract",
+      "Pinch of salt",
+      "1.5 tbsp dark choc chunks"
+     ]
+    },
+    {
+     "name": "For the festive sprinkles",
+     "items": [
+      "1.5 tbsp pistachios",
+      "1.5 tbsp dried cranberries",
+      "Mini gingerbread biscuits to decorate (optional)"
+     ]
+    }
+   ],
+   "method": [
+    "Blend the chickpeas, almond flour, protein powder, cashew butter, maple syrup, vanilla and salt until smooth.",
+    "Fold in the dark choc chunks.",
+    "Blitz the pistachios and dried cranberries into festive sprinkles and scatter them over the top.",
+    "Add mini gingerbread men to decorate and eat with a spoon, or roll the dough into 8-10 balls."
+   ],
+   "tip": "Taking the skins off the chickpeas makes the dough smoother. Rolled into 8-10 balls, it makes easy high protein snacks.",
+   "photos": [
+    {
+     "src": "photos/protein-chickpea-cookie-dough-1.jpg",
+     "alt": "A spoonful of protein chickpea cookie dough with dark chocolate chunks, pistachio and cranberry, lifted over a bowl with mini gingerbread men"
+    },
+    {
+     "src": "photos/protein-chickpea-cookie-dough-2.jpg",
+     "alt": "A blue bowl of chickpea cookie dough with mini gingerbread men, dark chocolate chunks, pistachio and cranberry, and a gold spoon"
+    },
+    {
+     "src": "photos/protein-chickpea-cookie-dough-3.jpg",
+     "alt": "Chickpea cookie dough rolled into balls with dark chocolate and cranberry, one held up over the bowl"
+    },
+    {
+     "src": "photos/protein-chickpea-cookie-dough-4.jpg",
+     "alt": "Pistachios and dried cranberries blitzed into festive sprinkles in a mini chopper"
+    }
+   ],
+   "wide": {
+    "src": "photos/protein-chickpea-cookie-dough-2.jpg",
+    "alt": "A blue bowl of chickpea cookie dough with mini gingerbread men, dark chocolate chunks, pistachio and cranberry, and a gold spoon"
+   },
+   "datePublished": "2026-12-27",
+   "draft": false,
+   "igOrder": -7
+  },
+  {
    "slug": "healthier-ferrero-rocher-truffles",
    "title": "Healthier Ferrero Rocher Truffles",
    "seoTitle": "Healthier Homemade Ferrero Rocher Truffles (No Bake)",
