@@ -78,7 +78,8 @@
     },
     {
      "src": "photos/edible-protein-brownie-batter-2.jpg",
-     "alt": "A blue bowl of chickpea brownie batter topped with coconut, white chocolate chips and a little penguin decoration"
+     "alt": "A blue bowl of chickpea brownie batter topped with coconut, white chocolate chips and a little penguin decoration",
+     "pos": "50% 4%"
     },
     {
      "src": "photos/edible-protein-brownie-batter-3.jpg",
@@ -91,7 +92,8 @@
    ],
    "wide": {
     "src": "photos/edible-protein-brownie-batter-2.jpg",
-    "alt": "A blue bowl of chickpea brownie batter topped with coconut, white chocolate chips and a little penguin decoration"
+    "alt": "A blue bowl of chickpea brownie batter topped with coconut, white chocolate chips and a little penguin decoration",
+    "pos": "50% 4%"
    },
    "datePublished": "2026-12-28",
    "draft": false,
@@ -181,7 +183,8 @@
    },
    "datePublished": "2026-12-27",
    "draft": false,
-   "igOrder": -7
+   "igOrder": -7,
+   "reel": "https://www.instagram.com/reel/DhdRkZVtUid/"
   },
   {
    "slug": "healthier-ferrero-rocher-truffles",
