@@ -9,6 +9,95 @@
  },
  "recipes": [
   {
+   "slug": "edible-protein-brownie-batter",
+   "title": "Edible Protein Brownie Batter",
+   "seoTitle": "Edible Protein Brownie Batter (No Bake, 35g Protein)",
+   "description": "Edible protein brownie batter made with chickpeas: 35g protein a bowl, no eggs or baking, with white choc chips and coconut snow on top.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 11,
+   "tile": "tan",
+   "tag": "No bake",
+   "pill": "35g protein · no bake",
+   "cats": [
+    "breakfast",
+    "snacks",
+    "desserts",
+    "festive"
+   ],
+   "protein": 35,
+   "kcal": null,
+   "per": "bowl",
+   "time": "10 min",
+   "timeShort": "10 min",
+   "prepMinutes": 10,
+   "makes": "Serves 1",
+   "category": "Dessert",
+   "keywords": [
+    "edible brownie batter",
+    "protein brownie batter",
+    "chickpea brownie batter",
+    "high protein dessert",
+    "no bake brownie batter",
+    "brownie batter balls"
+   ],
+   "intro": "Brownie batter you can eat straight from the bowl. The secret ingredient is chickpeas, so one bowl has about 35g protein and plenty of fibre, with no eggs and no baking. Blend the base, stir in cocoa, then top it with white choc chips and a snowfall of coconut. Or roll it into about 8 brownie batter balls for snacks.",
+   "groups": [
+    {
+     "name": "For the base",
+     "items": [
+      "1/2 can chickpeas (about 120g), drained & skins off",
+      "2 tbsp almond flour",
+      "12g vanilla protein powder",
+      "1/4 cup cashew butter",
+      "1 tbsp maple syrup",
+      "1/2 tsp vanilla extract",
+      "Pinch of salt"
+     ]
+    },
+    {
+     "name": "For the brownie batter",
+     "items": [
+      "1.5 tbsp cocoa powder",
+      "1.5 tbsp almond milk (until it looks right)",
+      "1 tbsp white choc chips",
+      "A sprinkle of desiccated coconut"
+     ]
+    }
+   ],
+   "method": [
+    "Blend the chickpeas, almond flour, protein powder, cashew butter, maple syrup, vanilla and salt until smooth.",
+    "Stir in the cocoa, then the almond milk a little at a time until it looks right.",
+    "Fold in the white choc chips and sprinkle with coconut.",
+    "Eat with a spoon, or roll into about 8 balls."
+   ],
+   "tip": "Taking the skins off the chickpeas makes the batter smoother. Add the almond milk slowly: you want it thick and fudgy, not runny.",
+   "photos": [
+    {
+     "src": "photos/edible-protein-brownie-batter-1.jpg",
+     "alt": "A spoonful of edible protein brownie batter with white chocolate chips and coconut, held over a bowl with a little penguin decoration"
+    },
+    {
+     "src": "photos/edible-protein-brownie-batter-2.jpg",
+     "alt": "A blue bowl of chickpea brownie batter topped with coconut, white chocolate chips and a little penguin decoration"
+    },
+    {
+     "src": "photos/edible-protein-brownie-batter-3.jpg",
+     "alt": "Chickpea brownie batter rolled into balls, one broken open on a gold spoon to show the white chocolate inside"
+    },
+    {
+     "src": "photos/edible-protein-brownie-batter-4.jpg",
+     "alt": "A brownie batter ball with coconut and white chocolate on a gold spoon"
+    }
+   ],
+   "wide": {
+    "src": "photos/edible-protein-brownie-batter-2.jpg",
+    "alt": "A blue bowl of chickpea brownie batter topped with coconut, white chocolate chips and a little penguin decoration"
+   },
+   "datePublished": "2026-12-28",
+   "draft": false,
+   "igOrder": -8
+  },
+  {
    "slug": "protein-chickpea-cookie-dough",
    "title": "Protein Chickpea Cookie Dough",
    "seoTitle": "High Protein Chickpea Cookie Dough (No Bake, 35g Protein)",
