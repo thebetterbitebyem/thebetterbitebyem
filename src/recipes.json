@@ -9,6 +9,195 @@
  },
  "recipes": [
   {
+   "slug": "pistachio-overload-chocolate-bar",
+   "title": "Pistachio Overload Chocolate Bar",
+   "seoTitle": "Pistachio Protein Chocolate Bar (No Bake, ~30g Protein)",
+   "description": "A no-bake pistachio chocolate bar with pistachio white choc, a creamy pistachio filling, protein crispies and about 30g protein per bar.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 13,
+   "tile": "sage",
+   "tag": "No bake",
+   "pill": "~30g protein · no bake",
+   "cats": [
+    "snacks",
+    "desserts",
+    "festive"
+   ],
+   "protein": 30,
+   "kcal": null,
+   "per": "bar",
+   "time": "20 min + chill until set",
+   "timeShort": "20 min + chill",
+   "prepMinutes": 20,
+   "makes": "Makes 1 big bar",
+   "category": "Dessert",
+   "keywords": [
+    "pistachio chocolate bar",
+    "protein chocolate bar",
+    "homemade pistachio chocolate",
+    "healthy pistachio chocolate",
+    "no bake chocolate bar",
+    "homemade chocolate gift"
+   ],
+   "intro": "Pistachio in every layer: pistachio white chocolate on the outside, a thick, creamy pistachio filling with crunchy protein crispies inside, and crushed pistachios and cranberries on top. It has about 30g protein per bar, with no added cream or butter and no baking. Let it set in the fridge, wrap it in gold foil and it's a lovely homemade gift (or keep it for yourself).",
+   "groups": [
+    {
+     "name": "For the mould",
+     "items": [
+      "Desiccated coconut",
+      "Crushed pistachios",
+      "Crushed dried cranberries"
+     ]
+    },
+    {
+     "name": "For the pistachio chocolate",
+     "items": [
+      "150g white chocolate, melted",
+      "2 loaded tsp pistachio spread"
+     ]
+    },
+    {
+     "name": "For the filling",
+     "items": [
+      "150g silken tofu (half a pack)",
+      "2 loaded tsp pistachio spread",
+      "A spoonful of the melted white chocolate",
+      "2 loaded tsp white choc protein crispies (I used Vilgain)"
+     ]
+    }
+   ],
+   "method": [
+    "Sprinkle desiccated coconut, crushed pistachios and crushed dried cranberries into a chocolate bar mould.",
+    "Stir 2 tsp pistachio spread into the melted white chocolate. Add a layer to the mould and let it set.",
+    "Blend the silken tofu, the other 2 tsp pistachio spread and a spoonful of the melted white chocolate until smooth, then stir in the protein crispies.",
+    "Spread the filling over the set chocolate, then top with the rest of the pistachio chocolate.",
+    "Chill until set, then unmould and wrap in gold foil."
+   ],
+   "tip": "Let the first chocolate layer set before you add the filling, so the layers stay neat. Wrapped in gold foil, it's a lovely homemade gift to bring to a party.",
+   "photos": [
+    {
+     "src": "photos/pistachio-overload-chocolate-bar-1.jpg",
+     "alt": "A stack of pistachio chocolate bar pieces showing layers of creamy pistachio filling, on silver and gold foil"
+    },
+    {
+     "src": "photos/pistachio-overload-chocolate-bar-2.jpg",
+     "alt": "The whole pistachio chocolate bar on silver foil, topped with crushed pistachios and cranberries, next to Christmas envelopes",
+     "pos": "62% 50%"
+    },
+    {
+     "src": "photos/pistachio-overload-chocolate-bar-3.jpg",
+     "alt": "A piece of the pistachio bar held up to show the creamy filling, over the rest of the bar",
+     "pos": "58% 50%"
+    },
+    {
+     "src": "photos/pistachio-overload-chocolate-bar-4.jpg",
+     "alt": "A bitten piece of the pistachio bar showing the thick pistachio filling and white choc protein crispies"
+    },
+    {
+     "src": "photos/pistachio-overload-chocolate-bar-5.jpg",
+     "alt": "The pistachio chocolate bar held up with a broken edge showing the filling, a whole pistachio on top"
+    }
+   ],
+   "wide": {
+    "src": "photos/pistachio-overload-chocolate-bar-1.jpg",
+    "alt": "A stack of pistachio chocolate bar pieces showing layers of creamy pistachio filling, on silver and gold foil"
+   },
+   "datePublished": "2026-12-30",
+   "draft": false,
+   "igOrder": -10,
+   "reel": "https://www.instagram.com/reel/DhlNCZAtLCN/"
+  },
+  {
+   "slug": "chestnut-coffee-chocolate-bar",
+   "title": "Chestnut Coffee Chocolate Bar",
+   "seoTitle": "Chestnut Coffee Protein Chocolate Bar (No Bake, 30g Protein)",
+   "description": "A no-bake chestnut coffee chocolate bar: a snappy dark chocolate shell, a silky chestnut espresso filling and 30g protein per bar.",
+   "series": "Festive Recipe Series",
+   "seriesOrder": 12,
+   "tile": "tan",
+   "tag": "No bake",
+   "pill": "30g protein · no bake",
+   "cats": [
+    "snacks",
+    "desserts",
+    "festive"
+   ],
+   "protein": 30,
+   "kcal": null,
+   "per": "bar",
+   "time": "20 min + chill until set",
+   "timeShort": "20 min + chill",
+   "prepMinutes": 20,
+   "makes": "Makes 1 big bar",
+   "category": "Dessert",
+   "keywords": [
+    "chestnut chocolate bar",
+    "coffee chocolate bar",
+    "protein chocolate bar",
+    "homemade chocolate gift",
+    "no bake chocolate bar",
+    "gifts for coffee lovers"
+   ],
+   "intro": "The perfect gift for coffee lovers: a snappy dark chocolate shell, a silky chestnut coffee filling and crunchy protein crispies in every bite. It has 30g protein per bar, with no added cream or butter and no baking. Let it set, wrap it in gold foil and it's ready to give.",
+   "groups": [
+    {
+     "name": "For the chocolate shell",
+     "items": [
+      "Desiccated coconut, for the mould",
+      "150g dark chocolate, melted (I used 80%, but use whatever you like)"
+     ]
+    },
+    {
+     "name": "For the filling",
+     "items": [
+      "150g silken tofu (half a pack)",
+      "100g chestnut purée (I used Merchant Gourmet)",
+      "1/2 shot espresso",
+      "50g white chocolate, melted",
+      "1 tbsp white choc protein crispies (I used Vilgain)"
+     ]
+    }
+   ],
+   "method": [
+    "Sprinkle desiccated coconut into a chocolate bar mould, then add a layer of melted dark chocolate and let it set.",
+    "Blend the silken tofu, chestnut purée, espresso and melted white chocolate until smooth.",
+    "Stir in the protein crispies.",
+    "Spread the filling over the set chocolate, then top with the rest of the dark chocolate.",
+    "Chill until set, then unmould and wrap in gold foil."
+   ],
+   "tip": "Use as much dark chocolate as your mould needs to fill it. An 80% dark chocolate keeps the bar rich and not too sweet next to the coffee filling.",
+   "photos": [
+    {
+     "src": "photos/chestnut-coffee-chocolate-bar-1.jpg",
+     "alt": "The whole chestnut coffee chocolate bar with coconut on top, in gold and silver foil next to Christmas envelopes",
+     "pos": "60% 50%"
+    },
+    {
+     "src": "photos/chestnut-coffee-chocolate-bar-2.jpg",
+     "alt": "The top of the bar lifted off to show the silky chestnut coffee filling"
+    },
+    {
+     "src": "photos/chestnut-coffee-chocolate-bar-3.jpg",
+     "alt": "The bar snapped open, showing the thick chestnut coffee filling inside the dark chocolate shell",
+     "pos": "66% 50%"
+    },
+    {
+     "src": "photos/chestnut-coffee-chocolate-bar-4.jpg",
+     "alt": "The chestnut coffee chocolate bar in opened gold foil, showing the dark chocolate shell and the filling",
+     "pos": "66% 50%"
+    }
+   ],
+   "wide": {
+    "src": "photos/chestnut-coffee-chocolate-bar-1.jpg",
+    "alt": "The whole chestnut coffee chocolate bar with coconut on top, in gold and silver foil next to Christmas envelopes",
+    "pos": "60% 50%"
+   },
+   "datePublished": "2026-12-29",
+   "draft": false,
+   "igOrder": -9,
+   "reel": "https://www.instagram.com/reel/Dhig0A9tQln/"
+  },
+  {
    "slug": "edible-protein-brownie-batter",
    "title": "Edible Protein Brownie Batter",
    "seoTitle": "Edible Protein Brownie Batter (No Bake, 35g Protein)",
